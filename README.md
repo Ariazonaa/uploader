@@ -418,7 +418,8 @@ A short overview. Please report vulnerabilities as described in
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 opening a pull request. Some features have been considered and deliberately left out
 (for example S3 storage, folders and tags, or password-protected files), so for
-anything larger, open an issue to discuss it first.
+anything larger, open an issue to discuss it first. If you use AI, the rules are in
+[AI_POLICY.md](AI_POLICY.md).
 
 ## License
 

@@ -70,6 +70,11 @@ npm run build        # tsc -b && vite build
   (`src/lib/i18n/en.ts` and `de.ts`).
 - Format with Prettier (`npx prettier --write`) before committing.
 
+## Using AI
+
+AI-assisted contributions are welcome. The rules, including what to say in the pull
+request, are in [AI_POLICY.md](AI_POLICY.md).
+
 ## Pull requests
 
 - Keep each PR focused on one change and describe what it fixes and how you

@@ -438,7 +438,8 @@ beschrieben melden, nicht in einem öffentlichen Issue.
 Beiträge sind willkommen. Vor einem Pull Request bitte [CONTRIBUTING.md](CONTRIBUTING.md)
 lesen. Manche Funktionen wurden geprüft und bewusst weggelassen (etwa S3-Speicher,
 Ordner und Tags oder passwortgeschützte Dateien). Größere Vorhaben deshalb am besten
-zuerst in einem Issue besprechen.
+zuerst in einem Issue besprechen. Wer KI benutzt, findet die Regeln in
+[AI_POLICY.md](AI_POLICY.md) (Englisch).
 
 ## Lizenz
 
